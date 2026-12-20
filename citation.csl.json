@@ -1,6 +1,6 @@
 {
+  "id": "10.5281/zenodo.25435070",
   "type": "book",
-  "id": "10.5281/zenodo.25429784",
   "title": "Concordance of Rules",
   "author": [
     {
@@ -19,6 +19,7 @@
       "family": "Junyor"
     }
   ],
+  "publisher": "Regula Benedicti Trust",
   "issued": {
     "date-parts": [
       [
@@ -28,8 +29,7 @@
       ]
     ]
   },
-  "edition": "1.0",
-  "publisher": "Regula Benedicti Trust",
-  "DOI": "10.5281/zenodo.25429784",
-  "URL": "https://regulabenedicti.org/library/concordance/v1.0/"
+  "DOI": "10.5281/zenodo.25435070",
+  "URL": "https://regulabenedicti.org/library/concordance/v1.0.1/",
+  "edition": "1.0.1"
 }
