@@ -1,0 +1,35 @@
+{
+  "type": "book",
+  "id": "10.5281/zenodo.25429784",
+  "title": "Concordance of Rules",
+  "author": [
+    {
+      "literal": "Benedict of Aniane"
+    }
+  ],
+  "editor": [
+    {
+      "given": "Brian",
+      "family": "Junyor"
+    }
+  ],
+  "translator": [
+    {
+      "given": "Brian",
+      "family": "Junyor"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        19
+      ]
+    ]
+  },
+  "edition": "1.0",
+  "publisher": "Regula Benedicti Trust",
+  "DOI": "10.5281/zenodo.25429784",
+  "URL": "https://regulabenedicti.org/library/concordance/v1.0/"
+}
