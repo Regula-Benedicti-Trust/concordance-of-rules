@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as follows."
+title: "Concordance of Rules: A Modern English Translation with Latin Source Texts"
+type: dataset
+version: "1.1"
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25734890
+url: https://regulabenedicti.org/library/concordance/v1.1/
+repository-code: https://github.com/Regula-Benedicti-Trust/concordance-of-rules
+license: CC-BY-4.0
+authors:
+  - name: Benedict of Aniane
+identifiers:
+  - type: other
+    value: "979-8-955526-16-4"
+    description: EPUB ISBN
+  - type: other
+    value: "979-8-955526-14-0"
+    description: Hardcover Volume I ISBN
+  - type: other
+    value: "979-8-955526-15-7"
+    description: Hardcover Volume II ISBN
+preferred-citation:
+  type: book
+  title: "Concordance of Rules: A Modern English Translation with Latin Source Texts"
+  authors:
+    - name: Benedict of Aniane
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+      orcid: https://orcid.org/0009-0007-1068-8119
+  translators:
+    - family-names: Junyor
+      given-names: Brian
+      orcid: https://orcid.org/0009-0007-1068-8119
+  publisher:
+    name: Regula Benedicti Trust
+  year: 2026
+  edition: "1.1"
+  doi: 10.5281/zenodo.25734890
+  url: https://regulabenedicti.org/library/concordance/v1.1/
+  isbn: "979-8-955526-16-4"

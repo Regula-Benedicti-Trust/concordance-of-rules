@@ -1,9 +1,13 @@
 # Concordance of Rules
 
-Benedict of Aniane. Concordance of Rules. Edited and translated by Brian Junyor. Regula Benedicti Trust. Version 1.0.1, 2026. https://doi.org/10.5281/zenodo.25435070
+A Modern English Translation with Latin Source Texts. Benedict of Aniane, edited by Brian Junyor. Regula Benedicti Trust, Regula Benedicti Library RBT 006.
 
-[Library edition](https://regulabenedicti.org/library/concordance/v1.0.1/) · [Zenodo](https://zenodo.org/records/25435070) · [Version 1.0](https://regulabenedicti.org/library/concordance/v1.0/)
+Version 1.1. DOI [10.5281/zenodo.25734890](https://doi.org/10.5281/zenodo.25734890). [Library edition](https://regulabenedicti.org/library/concordance/v1.1/).
 
-Removed production instructions and status labels, aligned the notes with the documented limits of the manuscript comparison, and corrected the verse and heading presentation. The Latin and English passages are unchanged.
+- EPUB ISBN 979-8-955526-16-4
+- Hardcover Volume I ISBN 979-8-955526-14-0
+- Hardcover Volume II ISBN 979-8-955526-15-7
 
-© 2026 Brian Junyor. The English translation, editorial transcription and notes are licensed under CC BY 4.0. The historical Latin is in the public domain.
+The English translation, notes and editorial matter are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The historical Latin is in the public domain.
+
+Verify the download files against `SHA256SUMS`. The source archive contains the frozen text, settings and build scripts.
